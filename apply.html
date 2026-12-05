@@ -42,120 +42,146 @@
   </div>
 </header>
 <main>
-<section class="page-hero">
+<section class="apply-hero">
+  <div class="container apply-hero-grid">
+    <div>
+      <span class="eyebrow">Admissions 2027</span>
+      <h1>Apply to <em>Sounds of Paris</em></h1>
+      <p class="lead">Join about thirty young pianists, violists and saxophonists for a week of lessons, chamber music and concerts in Beijing.</p>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="apply-form.html">Apply Now</a>
+        <a class="btn btn-ghost-light" href="#requirements">Repertoire</a>
+      </div>
+    </div>
+    <div class="deadline-card">
+      <span class="eyebrow">Applications close</span>
+      <div class="dl-date">March 31, 2027</div>
+      <div class="count" data-count>
+        <div><strong data-d>--</strong><span>days</span></div>
+        <div><strong data-h>--</strong><span>hours</span></div>
+        <div><strong data-m>--</strong><span>minutes</span></div>
+      </div>
+      <span class="small">Beijing time, 23:59</span>
+    </div>
+  </div>
+</section>
+
+<section class="facts-sec">
   <div class="container">
-    <span class="eyebrow">Admissions</span>
-    <h1>How to Apply</h1>
-    <p class="lead">Apply as an active participant in piano, viola or saxophone. Applications close on March 31, 2027.</p>
+    <div class="facts">
+      <div><strong>16&ndash;28</strong><span>Age range</span></div>
+      <div><strong>3</strong><span>Instruments</span></div>
+      <div><strong>~10</strong><span>Places per instrument</span></div>
+      <div><strong>RMB 500</strong><span>Application fee, credited to tuition</span></div>
+    </div>
   </div>
 </section>
 
 <section>
   <div class="container">
-    <div class="deadline">
-      <div>
-        <span class="eyebrow" style="color:var(--gold-light)">Application Deadline</span>
-        <div class="date">March 31, 2027</div>
-        <div class="countdown" data-countdown></div>
-      </div>
-      <div class="btn-row"><a class="btn btn-gold" href="apply-form.html">Apply Now</a><a class="btn btn-ghost-light" href="#requirements">Requirements</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="section-cream" style="padding-top:64px">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Application Steps</span>
-      <h2>What to submit</h2>
+    <div class="section-head center" style="margin-left:auto;margin-right:auto">
+      <span class="eyebrow">How It Works</span>
+      <h2>Three steps to apply</h2>
       <hr class="rule">
     </div>
-    <ol class="steps">
-      <li><strong>Biography</strong>A short biography with your musical training and experience.</li>
-      <li><strong>Performance video</strong>A video of the required repertoire for your instrument (see below).</li>
-      <li><strong>Application fee</strong>RMB 500, credited toward tuition if you are admitted.</li>
+    <ol class="step-line">
+      <li><span class="s-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></span><span class="s-num">Step 01</span><strong>Biography</strong><p>Your musical training, teachers and experience.</p></li>
+      <li><span class="s-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></span><span class="s-num">Step 02</span><strong>Performance video</strong><p>The required repertoire for your instrument.</p></li>
+      <li><span class="s-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><span class="s-num">Step 03</span><strong>Application fee</strong><p>RMB 500, credited toward tuition if admitted.</p></li>
     </ol>
-    <p class="small" style="margin-top:20px">Applicants should be about 16&ndash;28 years old. Observers do not need to audition; see the <a href="program.html#observers">observer program</a>.</p>
   </div>
 </section>
 
-<section id="requirements">
+<section class="section-cream" id="requirements">
   <div class="container">
-    <div class="section-head">
+    <div class="section-head center" style="margin-left:auto;margin-right:auto">
       <span class="eyebrow">Repertoire Requirements</span>
-      <h2>Audition repertoire by instrument</h2>
+      <h2>What to prepare</h2>
       <hr class="rule">
     </div>
-    <div class="req-tabs">
-      <a href="#piano">Piano</a><a href="#viola">Viola</a><a href="#saxophone">Saxophone</a>
+
+    <div class="tabs" role="tablist" aria-label="Instrument">
+      <button role="tab" id="tab-piano" aria-controls="piano" aria-selected="true">Piano</button>
+      <button role="tab" id="tab-viola" aria-controls="viola" aria-selected="false">Viola</button>
+      <button role="tab" id="tab-saxophone" aria-controls="saxophone" aria-selected="false">Saxophone</button>
     </div>
 
-    <div class="req" id="piano">
-      <div class="req-head"><h3>Piano</h3><span class="count">1 work</span></div>
-      <ul class="works">
-        <li><span class="composer">One fast movement</span><span class="title">of a Classical sonata</span></li>
-      </ul>
+    <div class="tab-panel" role="tabpanel" id="piano" aria-labelledby="tab-piano">
+      <div class="panel-head"><h3>Piano</h3><span class="count">1 work</span></div>
+      <ol class="rep-list">
+        <li><span class="composer">One fast movement</span><span class="title">from a Classical sonata</span></li>
+      </ol>
     </div>
 
-    <div class="req" id="viola">
-      <div class="req-head"><h3>Viola</h3><span class="count">3 works</span></div>
-      <ul class="works">
+    <div class="tab-panel" role="tabpanel" id="viola" aria-labelledby="tab-viola">
+      <div class="panel-head"><h3>Viola</h3><span class="count">3 works</span></div>
+      <ol class="rep-list">
         <li><span class="composer">J. S. Bach</span><span class="title">One Cello Suite</span></li>
-        <li><span class="composer">One movement</span><span class="title">of a concerto</span></li>
-        <li><span class="composer">One movement</span><span class="title">of a sonata</span></li>
-      </ul>
+        <li><span class="composer">Concerto</span><span class="title">One movement</span></li>
+        <li><span class="composer">Sonata</span><span class="title">One movement</span></li>
+      </ol>
     </div>
 
-    <div class="req" id="saxophone">
-      <div class="req-head"><h3>Saxophone</h3><span class="count">2 works &middot; one from each category</span></div>
-      <h4>I. Standard Repertoire &mdash; choose one</h4>
-      <ul class="works">
-        <li><span class="composer">Florent Schmitt</span> <span class="dates">(1870&ndash;1958)</span><span class="title">L&eacute;gende, Op. 66 (1918)</span></li>
-        <li><span class="composer">Fernande Decruck</span> <span class="dates">(1896&ndash;1954)</span><span class="title">Sonata in C-sharp Minor (1943)</span></li>
-        <li><span class="composer">Henri Tomasi</span> <span class="dates">(1901&ndash;1971)</span><span class="title">Concerto for Alto Saxophone and Orchestra (1949)</span></li>
-        <li><span class="composer">Alfred Desenclos</span> <span class="dates">(1912&ndash;1971)</span><span class="title">Pr&eacute;lude, Cadence et Finale (1956)</span></li>
-      </ul>
-      <h4>II. Contemporary Repertoire &mdash; required work</h4>
-      <ul class="works">
-        <li><span class="composer">Vincent David</span><span class="title">&Eacute;veil de la toupie, for alto saxophone and piano</span></li>
-      </ul>
-      <h4>III. Video Submission Requirements</h4>
-      <ul class="check-list">
-        <li>Submit performance videos of both works above.</li>
-        <li>The concerto may be performed with a piano reduction.</li>
-        <li>Each work must be recorded in one continuous take, with no audio or video editing.</li>
-        <li>The video must show the performer clearly, with good sound quality.</li>
-        <li>The panel will assess technique, tone control, musical expression and the ability to interpret different styles.</li>
-      </ul>
+    <div class="tab-panel" role="tabpanel" id="saxophone" aria-labelledby="tab-saxophone">
+      <div class="panel-head"><h3>Saxophone</h3><span class="count">2 works &middot; one from each category</span></div>
+      <div class="sax-grid">
+        <div>
+          <h4>I. Standard repertoire <em>&mdash; choose one</em></h4>
+          <ol class="rep-list">
+            <li><span class="composer">Florent Schmitt<span class="dates">1870&ndash;1958</span></span><span class="title">L&eacute;gende, Op. 66 (1918)</span></li>
+            <li><span class="composer">Fernande Decruck<span class="dates">1896&ndash;1954</span></span><span class="title">Sonata in C-sharp Minor (1943)</span></li>
+            <li><span class="composer">Henri Tomasi<span class="dates">1901&ndash;1971</span></span><span class="title">Concerto for Alto Saxophone and Orchestra (1949)</span></li>
+            <li><span class="composer">Alfred Desenclos<span class="dates">1912&ndash;1971</span></span><span class="title">Pr&eacute;lude, Cadence et Finale (1956)</span></li>
+          </ol>
+        </div>
+        <div>
+          <h4>II. Contemporary repertoire <em>&mdash; required</em></h4>
+          <div class="required-work">
+            <span class="eyebrow">Required work</span>
+            <span class="composer">Vincent David</span>
+            <span class="title">&Eacute;veil de la toupie</span>
+            <span class="small">for alto saxophone and piano</span>
+          </div>
+          <h4 style="margin-top:28px">III. Video requirements</h4>
+          <ul class="tick-list">
+            <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Videos of both works above</li>
+            <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>The concerto may use a piano reduction</li>
+            <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>One continuous take per work, no audio or video editing</li>
+            <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Performer clearly visible, with good sound quality</li>
+            <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Assessed on technique, tone, expression and style</li>
+          </ul>
+        </div>
+      </div>
     </div>
-    <div class="center" style="margin-top:36px"><a class="btn btn-primary" href="apply-form.html">Start Your Application</a></div>
   </div>
 </section>
 
-<section class="section-cream">
-  <div class="container two-col">
-    <div>
-      <span class="eyebrow">Selection</span>
-      <h2>How we choose</h2>
-      <hr class="rule">
-      <p>Admission depends on artistic readiness, faculty coverage and available facilities. We plan to admit about ten students per instrument, with one full scholarship for each instrument.</p>
-    </div>
-    <div>
+<section>
+  <div class="container">
+    <div class="section-head center" style="margin-left:auto;margin-right:auto">
       <span class="eyebrow">Key Dates</span>
-      <h2>Timeline</h2>
+      <h2>Admissions timeline</h2>
       <hr class="rule">
-      <ul class="milestones">
-        <li><span class="when">March 31, 2027</span>Application deadline</li>
-        <li><span class="when">By April 30, 2027</span>Admissions finalized</li>
-        <li><span class="when">By May 15, 2027</span>Tuition payment confirmed</li>
-        <li><span class="when">June 14, 2027</span>Arrival and dormitory check-in</li>
-      </ul>
     </div>
+    <ol class="h-timeline">
+      <li class="now"><span class="when">March 31, 2027</span><span class="what">Application deadline</span></li>
+      <li><span class="when">April 30, 2027</span><span class="what">Admission results</span></li>
+      <li><span class="when">May 15, 2027</span><span class="what">Tuition payment due</span></li>
+      <li><span class="when">June 14, 2027</span><span class="what">Arrival &amp; check-in</span></li>
+    </ol>
+    <p class="small center" style="margin-top:28px">Admission depends on artistic readiness, faculty coverage and available facilities. One full scholarship is offered for each instrument.</p>
   </div>
 </section>
-<div class="container next-page">
-  <a href="concerts.html"><span><span class="label">Next</span><br><span class="title">The Concert Series</span></span><span class="arrow">&rarr;</span></a>
-</div>
+
+<section class="cta-band">
+  <div class="container cta-inner">
+    <div>
+      <h2>Ready to apply?</h2>
+      <p>The online form takes about ten minutes. Have your biography and video links ready.</p>
+    </div>
+    <a class="btn btn-gold btn-ico" href="apply-form.html">Start Application<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
 </main>
 <footer class="site-footer">
   <div class="container">

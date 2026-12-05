@@ -42,76 +42,89 @@
   </div>
 </header>
 <main>
-<section class="page-hero">
+<section class="form-hero">
   <div class="container">
-    <span class="eyebrow">Application Form</span>
-    <h1>Apply to Sounds of Paris</h1>
-    <p class="lead">Active participant application for piano, viola and saxophone. Deadline: March 31, 2027.</p>
+    <a class="back-link" href="apply.html">&larr; Requirements</a>
+    <h1>Application Form</h1>
+    <p class="lead">Active participant &middot; Piano, viola or saxophone &middot; Deadline March 31, 2027</p>
   </div>
 </section>
 
-<section>
-  <div class="container narrow">
-    <div class="note"><p><strong>Demo form.</strong> This form is part of a student course project. Nothing you enter is sent or stored.</p></div>
-    <form id="apply-form" class="form" action="submitted.html" novalidate>
+<section class="form-sec">
+  <div class="container form-layout">
+    <aside class="form-aside">
+      <ol class="form-steps">
+        <li><a href="#f-personal"><span>01</span>Personal</a></li>
+        <li><a href="#f-program"><span>02</span>Program</a></li>
+        <li><a href="#f-bio"><span>03</span>Biography</a></li>
+        <li><a href="#f-rep"><span>04</span>Repertoire &amp; video</a></li>
+        <li><a href="#f-declare"><span>05</span>Declaration</a></li>
+      </ol>
+      <div class="aside-card">
+        <div><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg><span>Deadline<br><strong>March 31, 2027</strong></span></div>
+        <div><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg><span>Application fee<br><strong>RMB 500</strong></span></div>
+      </div>
+      <p class="demo-note">Demo form for a student course project. Nothing you enter is sent or stored.</p>
+    </aside>
 
-      <fieldset>
-        <legend><span>01</span> Personal Information</legend>
+    <form id="apply-form" class="form" action="submitted.html" novalidate>
+      <fieldset id="f-personal">
+        <legend><span class="n">01</span>Personal information</legend>
         <div class="field-row">
-          <div class="field"><label for="first">First name *</label><input id="first" name="first" required autocomplete="given-name"></div>
-          <div class="field"><label for="last">Last name *</label><input id="last" name="last" required autocomplete="family-name"></div>
+          <div class="field"><label for="first">First name <i>*</i></label><input id="first" name="first" required autocomplete="given-name"></div>
+          <div class="field"><label for="last">Last name <i>*</i></label><input id="last" name="last" required autocomplete="family-name"></div>
         </div>
         <div class="field-row">
-          <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+          <div class="field"><label for="email">Email <i>*</i></label><input id="email" name="email" type="email" required autocomplete="email" placeholder="name@example.com"></div>
           <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
         </div>
         <div class="field-row">
-          <div class="field"><label for="dob">Date of birth *</label><input id="dob" name="dob" type="date" required></div>
-          <div class="field"><label for="country">Country / region *</label><input id="country" name="country" required autocomplete="country-name"></div>
+          <div class="field"><label for="dob">Date of birth <i>*</i></label><input id="dob" name="dob" type="date" required></div>
+          <div class="field"><label for="country">Country / region <i>*</i></label><input id="country" name="country" required autocomplete="country-name"></div>
         </div>
-        <div class="field"><label for="school">Current school or institution *</label><input id="school" name="school" required></div>
+        <div class="field"><label for="school">Current school or institution <i>*</i></label><input id="school" name="school" required></div>
       </fieldset>
 
-      <fieldset>
-        <legend><span>02</span> Program</legend>
-        <div class="field">
-          <span class="label">Instrument *</span>
-          <div class="choice-row">
-            <label class="choice"><input type="radio" name="instrument" value="Piano" required><span>Piano</span></label>
-            <label class="choice"><input type="radio" name="instrument" value="Viola"><span>Viola</span></label>
-            <label class="choice"><input type="radio" name="instrument" value="Saxophone"><span>Saxophone</span></label>
-          </div>
+      <fieldset id="f-program">
+        <legend><span class="n">02</span>Program</legend>
+        <span class="label">Instrument <i>*</i></span>
+        <div class="choice-cards">
+          <label class="choice-card"><input type="radio" name="instrument" value="Piano" required><span class="cc"><span class="cc-num">I</span><strong>Piano</strong><small>1 work</small></span></label>
+          <label class="choice-card"><input type="radio" name="instrument" value="Viola"><span class="cc"><span class="cc-num">II</span><strong>Viola</strong><small>3 works</small></span></label>
+          <label class="choice-card"><input type="radio" name="instrument" value="Saxophone"><span class="cc"><span class="cc-num">III</span><strong>Saxophone</strong><small>2 works</small></span></label>
         </div>
         <div class="field"><label for="teacher">Current teacher</label><input id="teacher" name="teacher"></div>
-        <label class="check"><input type="checkbox" name="scholarship"> I would like to be considered for the full scholarship.</label>
+        <label class="check"><input type="checkbox" name="scholarship"><span>Consider me for the full scholarship (one per instrument).</span></label>
       </fieldset>
 
-      <fieldset>
-        <legend><span>03</span> Biography</legend>
-        <div class="field"><label for="bio">Short biography * <span class="hint">Training, teachers, competitions and performances</span></label><textarea id="bio" name="bio" rows="6" required></textarea></div>
+      <fieldset id="f-bio">
+        <legend><span class="n">03</span>Biography</legend>
+        <div class="field"><label for="bio">Short biography <i>*</i></label><textarea id="bio" name="bio" rows="6" required placeholder="Training, teachers, competitions and performances"></textarea></div>
       </fieldset>
 
-      <fieldset>
-        <legend><span>04</span> Repertoire &amp; Video</legend>
-        <p class="small" data-rep="none">Choose your instrument above to see the required repertoire.</p>
+      <fieldset id="f-rep">
+        <legend><span class="n">04</span>Repertoire &amp; video</legend>
+        <div class="rep-empty" data-rep="none"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Choose your instrument in step 02 to see the required repertoire.</div>
 
         <div class="rep-group" data-rep="Piano" hidden>
-          <p class="small">One fast movement of a Classical sonata.</p>
-          <div class="field"><label>Work *</label><input name="piano_work" placeholder="e.g. Composer &ndash; Sonata, movement" data-req></div>
-          <div class="field"><label>Video link *</label><input name="piano_video" type="url" placeholder="https://" data-req></div>
+          <p class="rep-note">One fast movement of a Classical sonata.</p>
+          <div class="field"><label>Work <i>*</i></label><input name="piano_work" placeholder="Composer, sonata, movement" data-req></div>
+          <div class="field"><label>Video link <i>*</i></label><input name="piano_video" type="url" placeholder="https://" data-req></div>
         </div>
 
         <div class="rep-group" data-rep="Viola" hidden>
-          <p class="small">One Bach Cello Suite, one concerto movement and one sonata movement.</p>
-          <div class="field"><label>Bach Cello Suite *</label><input name="viola_bach" placeholder="Suite and movement(s)" data-req></div>
-          <div class="field"><label>Concerto movement *</label><input name="viola_concerto" data-req></div>
-          <div class="field"><label>Sonata movement *</label><input name="viola_sonata" data-req></div>
-          <div class="field"><label>Video link(s) *</label><input name="viola_video" type="url" placeholder="https://" data-req></div>
+          <p class="rep-note">One Bach Cello Suite, one concerto movement and one sonata movement.</p>
+          <div class="field"><label>Bach Cello Suite <i>*</i></label><input name="viola_bach" placeholder="Suite and movement(s)" data-req></div>
+          <div class="field-row">
+            <div class="field"><label>Concerto movement <i>*</i></label><input name="viola_concerto" data-req></div>
+            <div class="field"><label>Sonata movement <i>*</i></label><input name="viola_sonata" data-req></div>
+          </div>
+          <div class="field"><label>Video link <i>*</i></label><input name="viola_video" type="url" placeholder="https://" data-req></div>
         </div>
 
         <div class="rep-group" data-rep="Saxophone" hidden>
           <div class="field">
-            <label for="sax_standard">Standard repertoire (choose one) *</label>
+            <label for="sax_standard">Standard repertoire &mdash; choose one <i>*</i></label>
             <select id="sax_standard" name="sax_standard" data-req>
               <option value="">Select a work</option>
               <option>Schmitt &ndash; L&eacute;gende, Op. 66</option>
@@ -120,23 +133,22 @@
               <option>Desenclos &ndash; Pr&eacute;lude, Cadence et Finale</option>
             </select>
           </div>
-          <div class="field"><label>Video link &ndash; standard work *</label><input name="sax_video1" type="url" placeholder="https://" data-req></div>
-          <div class="field"><label>Contemporary work</label><input value="Vincent David &ndash; &Eacute;veil de la toupie" readonly></div>
-          <div class="field"><label>Video link &ndash; contemporary work *</label><input name="sax_video2" type="url" placeholder="https://" data-req></div>
-          <p class="small">Each work must be one continuous, unedited take. The concerto may use a piano reduction.</p>
+          <div class="field"><label>Video link &mdash; standard work <i>*</i></label><input name="sax_video1" type="url" placeholder="https://" data-req></div>
+          <div class="fixed-work"><span class="label">Contemporary &mdash; required</span>Vincent David &middot; <em>&Eacute;veil de la toupie</em></div>
+          <div class="field"><label>Video link &mdash; contemporary work <i>*</i></label><input name="sax_video2" type="url" placeholder="https://" data-req></div>
+          <p class="rep-note">Each work must be one continuous, unedited take. The concerto may use a piano reduction.</p>
         </div>
       </fieldset>
 
-      <fieldset>
-        <legend><span>05</span> Declaration</legend>
-        <p class="small">Application fee: RMB 500, credited toward tuition if admitted. Payment details are sent after you submit.</p>
-        <label class="check"><input type="checkbox" name="agree" required> I confirm that the information and recordings are my own and accurate. *</label>
+      <fieldset id="f-declare">
+        <legend><span class="n">05</span>Declaration</legend>
+        <p class="rep-note">Payment details for the RMB 500 application fee are sent after you submit.</p>
+        <label class="check"><input type="checkbox" name="agree" required><span>I confirm that the information and recordings are my own and accurate. <i>*</i></span></label>
       </fieldset>
 
-      <p class="form-error" id="form-error" role="alert" hidden>Please complete all required fields marked with *.</p>
+      <p class="form-error" id="form-error" role="alert" hidden>Please complete the required fields marked with *.</p>
       <div class="form-actions">
-        <button type="submit" class="btn btn-primary">Submit Application</button>
-        <a href="apply.html" class="btn btn-ghost">Back to Requirements</a>
+        <button type="submit" class="btn btn-primary btn-ico">Submit Application<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </div>
     </form>
   </div>

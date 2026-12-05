@@ -1,4 +1,5 @@
 // Mobile navigation
+document.documentElement.classList.add('js');
 (function () {
   var btn = document.querySelector('.nav-toggle');
   if (btn) {
@@ -104,4 +105,45 @@
   var instEl = document.querySelector('[data-instrument]');
   if (inst && instEl) instEl.textContent = inst;
   refEl.textContent = 'SOP-2027-' + String(Math.floor(1000 + Math.random() * 9000));
+})();
+
+// Requirement tabs
+(function () {
+  var tabs = document.querySelectorAll('.tabs [role="tab"]');
+  if (!tabs.length) return;
+  function select(tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      var p = document.getElementById(t.getAttribute('aria-controls'));
+      if (p) p.hidden = !on;
+    });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { select(t); });
+    t.addEventListener('keydown', function (e) {
+      var n = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (n) { var next = tabs[(i + n + tabs.length) % tabs.length]; select(next); next.focus(); }
+    });
+  });
+  var hash = location.hash.replace('#', '');
+  var start = Array.prototype.find.call(tabs, function (t) { return t.getAttribute('aria-controls') === hash; }) || tabs[0];
+  select(start);
+})();
+
+// Deadline countdown (days / hours / minutes)
+(function () {
+  var box = document.querySelector('[data-count]');
+  if (!box) return;
+  var deadline = new Date('2027-03-31T23:59:59+08:00');
+  function pad(n) { return n < 10 ? '0' + n : '' + n; }
+  function tick() {
+    var ms = Math.max(0, deadline - new Date());
+    var d = Math.floor(ms / 86400000), h = Math.floor(ms / 3600000) % 24, m = Math.floor(ms / 60000) % 60;
+    box.querySelector('[data-d]').textContent = d;
+    box.querySelector('[data-h]').textContent = pad(h);
+    box.querySelector('[data-m]').textContent = pad(m);
+  }
+  tick(); setInterval(tick, 30000);
 })();
