@@ -32,3 +32,12 @@ This is a student course proposal, not an announcement of an approved event.
 Put portrait photos in `assets/faculty/` with these file names (JPG, portrait shape works best). Missing photos fall back to initials.
 
 `danwen-wei.jpg`, `yuan-sheng.jpg`, `zhen-su.jpg`, `hai-cao.jpg`, `sean-xue.jpg`, `ye-wang.jpg`
+
+## Venue photos
+
+Put campus photos in `assets/venue/` with these file names (landscape JPG, at least 1600 px wide for `campus.jpg`):
+
+- `campus.jpg` – large banner at the top of the Venue page
+- `gate.jpg` – East gate
+- `hall.jpg` – Opera and Concert Hall
+- `dorm.jpg` – Student dormitory (shown in portrait crop)
