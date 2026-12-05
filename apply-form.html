@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Application Form | Sounds of Paris 2027</title>
+<meta name="description" content="Demo application form for Sounds of Paris, Beijing 2027.">
+<meta name="theme-color" content="#001A3F">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Sounds of Paris home">
+      <img src="assets/emblem.png" alt="" width="240" height="275">
+      <span class="brand-text">
+        <span class="brand-name">Sounds <i>of</i> Paris</span>
+        <span class="brand-sub">Beijing 2027</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="program.html">Program</a></li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="apply.html">Apply</a></li>
+        <li><a href="concerts.html">Concerts</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="venue.html">Venue &amp; Stay</a></li>
+        <li><a href="brand.html">Brand</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Application Form</span>
+    <h1>Apply to Sounds of Paris</h1>
+    <p class="lead">Active participant application for piano, viola and saxophone. Deadline: March 31, 2027.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container narrow">
+    <div class="note"><p><strong>Demo form.</strong> This form is part of a student course project. Nothing you enter is sent or stored.</p></div>
+    <form id="apply-form" class="form" action="submitted.html" novalidate>
+
+      <fieldset>
+        <legend><span>01</span> Personal Information</legend>
+        <div class="field-row">
+          <div class="field"><label for="first">First name *</label><input id="first" name="first" required autocomplete="given-name"></div>
+          <div class="field"><label for="last">Last name *</label><input id="last" name="last" required autocomplete="family-name"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+          <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="dob">Date of birth *</label><input id="dob" name="dob" type="date" required></div>
+          <div class="field"><label for="country">Country / region *</label><input id="country" name="country" required autocomplete="country-name"></div>
+        </div>
+        <div class="field"><label for="school">Current school or institution *</label><input id="school" name="school" required></div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span>02</span> Program</legend>
+        <div class="field">
+          <span class="label">Instrument *</span>
+          <div class="choice-row">
+            <label class="choice"><input type="radio" name="instrument" value="Piano" required><span>Piano</span></label>
+            <label class="choice"><input type="radio" name="instrument" value="Viola"><span>Viola</span></label>
+            <label class="choice"><input type="radio" name="instrument" value="Saxophone"><span>Saxophone</span></label>
+          </div>
+        </div>
+        <div class="field"><label for="teacher">Current teacher</label><input id="teacher" name="teacher"></div>
+        <label class="check"><input type="checkbox" name="scholarship"> I would like to be considered for the full scholarship.</label>
+      </fieldset>
+
+      <fieldset>
+        <legend><span>03</span> Biography</legend>
+        <div class="field"><label for="bio">Short biography * <span class="hint">Training, teachers, competitions and performances</span></label><textarea id="bio" name="bio" rows="6" required></textarea></div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span>04</span> Repertoire &amp; Video</legend>
+        <p class="small" data-rep="none">Choose your instrument above to see the required repertoire.</p>
+
+        <div class="rep-group" data-rep="Piano" hidden>
+          <p class="small">One fast movement of a Classical sonata.</p>
+          <div class="field"><label>Work *</label><input name="piano_work" placeholder="e.g. Composer &ndash; Sonata, movement" data-req></div>
+          <div class="field"><label>Video link *</label><input name="piano_video" type="url" placeholder="https://" data-req></div>
+        </div>
+
+        <div class="rep-group" data-rep="Viola" hidden>
+          <p class="small">One Bach Cello Suite, one concerto movement and one sonata movement.</p>
+          <div class="field"><label>Bach Cello Suite *</label><input name="viola_bach" placeholder="Suite and movement(s)" data-req></div>
+          <div class="field"><label>Concerto movement *</label><input name="viola_concerto" data-req></div>
+          <div class="field"><label>Sonata movement *</label><input name="viola_sonata" data-req></div>
+          <div class="field"><label>Video link(s) *</label><input name="viola_video" type="url" placeholder="https://" data-req></div>
+        </div>
+
+        <div class="rep-group" data-rep="Saxophone" hidden>
+          <div class="field">
+            <label for="sax_standard">Standard repertoire (choose one) *</label>
+            <select id="sax_standard" name="sax_standard" data-req>
+              <option value="">Select a work</option>
+              <option>Schmitt &ndash; L&eacute;gende, Op. 66</option>
+              <option>Decruck &ndash; Sonata in C-sharp Minor</option>
+              <option>Tomasi &ndash; Concerto for Alto Saxophone</option>
+              <option>Desenclos &ndash; Pr&eacute;lude, Cadence et Finale</option>
+            </select>
+          </div>
+          <div class="field"><label>Video link &ndash; standard work *</label><input name="sax_video1" type="url" placeholder="https://" data-req></div>
+          <div class="field"><label>Contemporary work</label><input value="Vincent David &ndash; &Eacute;veil de la toupie" readonly></div>
+          <div class="field"><label>Video link &ndash; contemporary work *</label><input name="sax_video2" type="url" placeholder="https://" data-req></div>
+          <p class="small">Each work must be one continuous, unedited take. The concerto may use a piano reduction.</p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span>05</span> Declaration</legend>
+        <p class="small">Application fee: RMB 500, credited toward tuition if admitted. Payment details are sent after you submit.</p>
+        <label class="check"><input type="checkbox" name="agree" required> I confirm that the information and recordings are my own and accurate. *</label>
+      </fieldset>
+
+      <p class="form-error" id="form-error" role="alert" hidden>Please complete all required fields marked with *.</p>
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Submit Application</button>
+        <a href="apply.html" class="btn btn-ghost">Back to Requirements</a>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Sounds <i>of</i> Paris</div>
+        <p>A French Music Festival in Beijing &middot; From Impressionism to Modernism</p>
+        <p class="small" style="color:rgba(247,242,233,.7)">Different Voices. A Shared Musical Language.</p>
+      </div>
+      <div>
+        <h4>Festival</h4>
+        <ul>
+          <li>June 14&ndash;20, 2027</li>
+          <li>Central Conservatory of Music, Beijing</li>
+          <li>Piano &middot; Viola &middot; Saxophone</li>
+          <li>Application deadline: March 31, 2027</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="apply.html">Apply</a></li>
+          <li><a href="faculty.html">Faculty</a></li>
+          <li><a href="concerts.html">Concerts</a></li>
+          <li><a href="venue.html">Venue &amp; Stay</a></li>
+          <li><a href="about.html">About the Project</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">This website is a student course project for MHS 426 (Final Project). Sounds of Paris is a proposed festival, not an announcement of an approved event. The six-member planning team is not the festival&rsquo;s founder or organizer. Partner institutions, sponsorship amounts, faculty plans and campus arrangements are proposals and have not been confirmed.<br>&copy; <span data-year>2026</span> Sounds of Paris Planning Team &middot; MHS 426</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
